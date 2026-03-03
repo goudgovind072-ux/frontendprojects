@@ -1,0 +1,100 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f0f0f0;
+}
+
+/* Header/Navigation Styling */
+header {
+    background-color: white;
+    padding: 10px 20px;
+    border-bottom: 1px solid #ddd;
+    text-align: right;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+/* Dropdown Container and Trigger */
+.dropdown-trigger {
+    position: relative; /* Essential for dropdown positioning */
+    display: inline-block;
+}
+
+.dropdown-trigger button {
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 5px 15px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-left: 20px;
+}
+
+.dropdown-trigger .arrow {
+    font-weight: bold;
+    margin-left: 5px;
+}
+
+/* Dropdown Content Styling */
+.dropdown-content {
+    display: block; /* To show it immediately for the mockup */
+    position: absolute;
+    right: 0;
+    top: 100%; /* Position below the button */
+    background-color: white;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    z-index: 10;
+    min-width: 450px; /* Adjust width to fit content */
+    padding: 20px;
+    box-sizing: border-box;
+    display: flex; /* Use flexbox for the two columns */
+    border-radius: 4px;
+}
+
+.left-column {
+    flex: 2; /* Takes up more space */
+    padding-right: 20px;
+    border-right: 1px solid #eee;
+}
+
+.right-column {
+    flex: 1; /* Takes up less space */
+    padding-left: 20px;
+}
+
+/* Inner Content Styling */
+.dropdown-content h4 {
+    color: #333;
+    font-size: 15px;
+    font-weight: normal;
+    margin-bottom: 5px;
+}
+
+.dropdown-content p {
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+
+.dropdown-content a {
+    text-decoration: none;
+    color: #000;
+    font-size: 14px;
+    /* Reset the navigation link styling */
+    margin-left: 0; 
+}
+
+.dropdown-content a:hover {
+    text-decoration: underline;
+}
+
+.dropdown-content small {
+    display: block;
+    color: #666;
+    font-size: 11px;
+    margin-top: 3px;
+}

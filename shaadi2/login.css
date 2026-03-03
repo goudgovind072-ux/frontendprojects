@@ -1,0 +1,221 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f0f0f0; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+
+.modal-overlay {
+    position: fixed; 
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6); 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+
+.login-modal {
+    background-color: rgb(144, 234, 120);
+    padding: 30px 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 450px; 
+    position: relative;
+}
+
+.close-btn {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    color: #666;
+}
+.close-btn:hover {
+    color: #333;
+}
+
+
+.modal-header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.logo-placeholder {
+    width: 40px;
+    height: 40px;
+    background-color: #ea6720; 
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    border-radius: 6px;
+    line-height: 40px;
+    margin: 0 auto 10px;
+}
+
+.modal-header h2 {
+    font-size: 20px;
+    font-weight: 500;
+    color: #333;
+}
+
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 5px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+.form-group input:focus {
+    border-color: #00bcd4; 
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 188, 212, 0.3);
+}
+
+
+.form-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    color: #666;
+}
+
+.checkbox-group input[type="checkbox"] {
+    margin-right: 5px;
+    cursor: pointer;
+}
+
+.info-icon {
+    font-weight: bold;
+    color: #aaa;
+    margin-left: 5px;
+    cursor: help;
+}
+
+.forgot-password {
+    text-decoration: none;
+    color: #00bcd4;
+}
+.forgot-password:hover {
+    text-decoration: underline;
+}
+
+
+.btn {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-bottom: 10px;
+}
+
+
+.btn-login {
+    background-color: #00bcd4; 
+    color: white;
+}
+.btn-login:hover {
+    background-color: #00a4b8;
+}
+
+
+.or-separator {
+    text-align: center;
+    color: #1818de;
+    font-size: 14px;
+    margin: 10px 0;
+    position: relative;
+}
+
+.or-separator::before,
+.or-separator::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    width: 40%;
+    height: 1px;
+    background: #c31818;
+}
+
+.or-separator::before {
+    left: 0;
+}
+
+.or-separator::after {
+    right: 0;
+}
+
+
+.btn-otp {
+    background-color: #00bcd4;
+    color: rgb(200, 26, 26);
+}
+.btn-otp:hover {
+    background-color: #00a4b8;
+}
+
+
+.signup-footer {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 15px;
+    color: #666;
+}
+
+.signup-link {
+    color: #00bcd4;
+    text-decoration: none;
+    font-weight: bold;
+}
+.signup-link:hover {
+    text-decoration: underline;
+}
+
+
+@media (max-width: 500px) {
+    .login-modal {
+        margin: 20px;
+        padding: 20px;
+    }
+}

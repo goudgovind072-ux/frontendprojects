@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Modal</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+    <div class="modal-overlay">
+
+        <div class="login-modal">
+
+            <button class="close-btn">&times;</button>
+
+            <div class="modal-header">
+                <div class="logo-placeholder">S</div>
+                <h2>Welcome back! Please Login</h2>
+            </div>
+
+            <form class="login-form">
+                <div class="form-group">
+                    <label for="mobile-email">Mobile No. / Email ID</label>
+                    <input type="text" id="mobile-email" placeholder="Enter Mobile no. / Email ID" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" placeholder="Enter password" required>
+                </div>
+
+                <div class="form-row">
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="stay-logged-in" checked>
+                        <label for="stay-logged-in">Stay Logged in <span class="info-icon">?</span></label>
+                    </div>
+                    <a href="#" class="forgot-password">Forgot Password?</a>
+                </div>
+
+                <button type="submit" class="btn btn-login">Login</button>
+
+                <div class="or-separator">OR</div>
+
+                <button type="button" class="btn btn-otp">Login with OTP</button>
+            </form>
+
+            <div class="signup-footer">
+                New to Shaadi? <a href="#" class="signup-link">Sign Up Free ></a>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
